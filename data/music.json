@@ -1,5 +1,59 @@
 [
   {
+    "title": "Move B\u00c8LM\u00c8 EPI#161",
+    "artist": "Solange",
+    "source": "YouTube",
+    "time": "2026-11-29",
+    "image": "https://i.ytimg.com/vi/GEIYey3wCCI/hqdefault.jpg",
+    "spotify": "https://youtube.com/watch?v=GEIYey3wCCI",
+    "category": "Music"
+  },
+  {
+    "title": "Marvel Studios Debuts the 6th Spider-Man Logo For Tom Holland's Franchise - The Direct",
+    "artist": "Spider-Man",
+    "source": "The Direct",
+    "time": "2026-11-29",
+    "image": "",
+    "spotify": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcGFva0lDUUt0X2t4SFl3REdFYjlzZEg2MkJSU2J3Q1RYU2NkS0hXWjhjRnFvejFhWXdXcGVnY3lMSE1KSWNweTZQY2JYa0k1MEZCLXktQnZzMUhMTTZBQkdKUlFQN3ZwdlllYU1OdEJGM0wzRjNTWTdBcWpRVjhBNHJwYWhTa3Bh?oc=5",
+    "category": "Movies"
+  },
+  {
+    "title": "For it is by grace you have been saved, through faith\u2014and this is not from yourselves, it is the gift of God\u2014",
+    "artist": "Ephesians 2:8",
+    "source": "OurManna",
+    "time": "2026-11-29",
+    "image": "",
+    "spotify": "http://www.ourmanna.com/",
+    "category": "Faith"
+  },
+  {
+    "title": "Currently featured on beyonce.com",
+    "artist": "Beyonce",
+    "source": "beyonce.com",
+    "time": "2026-11-29",
+    "image": "https://cdn.sanity.io/images/fvrrd1kn/production/b3b9cafcaa5992600b483529afb9a6b4c7124a7e-1200x630.png?w=1200",
+    "spotify": "https://beyonce.com",
+    "category": "Beyonce News"
+  },
+  {
+    "title": "Zendaya and Tom Holland\u2019s $32M Real Estate Portfolio Spans London, New York, and Los Angeles - InStyle",
+    "artist": "Zendaya",
+    "source": "InStyle",
+    "time": "2026-11-28",
+    "image": "",
+    "spotify": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQM1hxZTVWRHFKMmFhemVURGpRc0hJbFpmT2JZMHpta2Flb1dHMDlUMGVhMWJHZlVCQzVTSFphbmNydkFTYkFLOVpveUMxVWhJSFpBeU51eDdQZFJJMFVmOUdxX3ZkMWdwQ0VETGkyaWZJMEs3WG5KOURJem8yNnMtVkVyS20?oc=5",
+    "category": "Zendaya"
+  },
+  {
+    "title": "Tom Holland\u2019s Spider-Man: Brand New Day Becomes An Instant Netflix Streaming Sensation - ScreenRant",
+    "artist": "Spider-Man",
+    "source": "ScreenRant",
+    "time": "2026-11-28",
+    "image": "",
+    "spotify": "https://news.google.com/rss/articles/CBMikAFBVV95cUxON2daSG95Ym9SZVpxaVFQYmxrU2VFMGxYMFdSXzBpV2FXUnFfdHFiMTZENEV0Vjl1MHZXb2RZQmhfQUtPWnhqRVN3OVRBOXhybTd3dkZ6MmM0WERvQkF5WExHQWNKNVRuYVhCRE00MGhiSEhJSXRQbTVXaFhZRW41V2VxUkNrSFRhZThhQmgydjU?oc=5",
+    "category": "Movies"
+  },
+  {
     "title": "The Marvel Decision That Almost Deleted Spider-Man From Existence - Comic Book Resources",
     "artist": "Spider-Man",
     "source": "Comic Book Resources",
@@ -18,30 +72,21 @@
     "category": "Beyonce News"
   },
   {
-    "title": "I put no trust in my bow, my sword does not bring me victory;",
-    "artist": "Psalm 44:6",
-    "source": "OurManna",
-    "time": "2026-11-28",
-    "image": "",
-    "spotify": "http://www.ourmanna.com/",
-    "category": "Faith"
+    "title": "MOVE B\u00c8LM\u00c8 EPI#160",
+    "artist": "Solange",
+    "source": "YouTube",
+    "time": "2026-11-27",
+    "image": "https://i.ytimg.com/vi/RCc9W192Hdc/hqdefault.jpg",
+    "spotify": "https://youtube.com/watch?v=RCc9W192Hdc",
+    "category": "Music"
   },
   {
-    "title": "Currently featured on beyonce.com",
-    "artist": "Beyonce",
-    "source": "beyonce.com",
-    "time": "2026-11-28",
-    "image": "https://cdn.sanity.io/images/fvrrd1kn/production/b3b9cafcaa5992600b483529afb9a6b4c7124a7e-1200x630.png?w=1200",
-    "spotify": "https://beyonce.com",
-    "category": "Beyonce News"
-  },
-  {
-    "title": "Spider-Man: Brand New Day\u2019s Streaming Release Tops Netflix Charts - The Direct",
+    "title": "'Spider-Man: Brand New Day' Hits No. 1 on Netflix in Nearly 40 Countries; No US Release Yet - What's on Netflix",
     "artist": "Spider-Man",
-    "source": "The Direct",
+    "source": "What's on Netflix",
     "time": "2026-11-27",
     "image": "",
-    "spotify": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOc0tTNVB2dzBOXy1ncGlaMTZvWVY0R0d3cDZ2WFZOUEpsU21SZl9fdEZ3NXFNWGRwNGRqeHFGZXRhaTkwU3l2d09TM0VMZVZCNTl5UXhWQzFDVFA5VkxKS2VaYTUxZng0dmhjVXRERFV5dnF5MmtNTVh4LXN4dHI3SG14N0hheHEyQ3hnUFE4WUY5S2dOQmc?oc=5",
+    "spotify": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMm1hc1JZci1oamZiWU5kbVJMeUpEZEE3Y3BGWTN6dWN1Nms1YWdGbVhkQ2tnQnhTa1hkNXJxY3RfSjMyelBwWlJ5dm1fS2VCUlhDNU1HYmNGNm1ieHBsVXZYOEI2akVaeDY0TjdhRDNwbW9yLWlYdlVOaXo5elY0V1BxVnFma1RrR1dDMGJxT2VEYUNOVlNBdzZUNmQzanNfenI3XzI4WQ?oc=5",
     "category": "Movies"
   },
   {
@@ -54,12 +99,21 @@
     "category": "Beyonce News"
   },
   {
-    "title": "Spider-Man: Brand New Day Reportedly Adding Avengers: Doomsday Scene In New Release - ScreenRant",
+    "title": "MOVE B\u00c8LM\u00c8 EPI#159",
+    "artist": "Solange",
+    "source": "YouTube",
+    "time": "2026-11-26",
+    "image": "https://i.ytimg.com/vi/a2sY12Ale5k/hqdefault.jpg",
+    "spotify": "https://youtube.com/watch?v=a2sY12Ale5k",
+    "category": "Music"
+  },
+  {
+    "title": "Spider-Man: Brand New Day\u2019s \u201cEncore\u201d Extended Cut Will Include Cut Avengers: Doomsday Scene - ComicBook.com",
     "artist": "Spider-Man",
-    "source": "ScreenRant",
+    "source": "ComicBook.com",
     "time": "2026-11-26",
     "image": "",
-    "spotify": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZmxyQWdPZnNSVWt5X1ZUS2R3elBxNlJ5VTFFRnRnVkVqWGpWelJBZkZZQjNKLWYwZk1qUXQtMFVsOWR1emVCNTdmMXNLSGlobFEyNmQxSGFpWkdvTjYySmNQTnpvNmlIS0p5aFB0U19FaFpBOTV4dXNpbmNBZy1kZVR4ZXRMVkFoR0pvdnFnQTlZM1U?oc=5",
+    "spotify": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQazJRcTZBRGZpbVFHMDgtMEpUNHlxdTRWYXlRNHoyMHhBOEZIT053c0QxcjM0amljei1GMkphVVVpRTlrTUI4dHNqOWJTeWhBOHcwTHdpLWlodGExZUdwSHFhdHFIOUZLNVh4LXJyRzVra2NvMWx4ZzdGNjJyR3o3NUlzUDJSbWVxQm1WaWJGci1rQi0yeG15OVhlWDc5WExTTkZqT3ZkUzRBSWwzel8xSTFrVDZzTTR1aV9yYUx3?oc=5",
     "category": "Movies"
   },
   {
@@ -72,15 +126,6 @@
     "category": "Movies"
   },
   {
-    "title": "Sony's $2.5 Billion Spider-Man Movie Gets Unexpected Genre Shift - Comic Book Resources",
-    "artist": "Spider-Man",
-    "source": "Comic Book Resources",
-    "time": "2026-11-26",
-    "image": "",
-    "spotify": "https://news.google.com/rss/articles/CBMickFVX3lxTFBCR045QXl0WXBkeFlFNmtaZVVCQkdrUk1WRk0zNWkxYVBwdHJ2TVd0YUowcnpyNm8tVF9JZXR1Sy1XRUZPNFM4ZlNqRUM1VGFVTlZNNkkyZEFMVEV2bkl6VDlsOFlOODlmS3Y5Q3AtazZUUQ?oc=5",
-    "category": "Movies"
-  },
-  {
     "title": "Jennifer Lawrence Convinced Us to Ditch Our Boring Black Flats for Pretty Loafers in This Elegant Color \u2014 from $20 - People.com",
     "artist": "Zendaya",
     "source": "People.com",
@@ -90,31 +135,67 @@
     "category": "Zendaya"
   },
   {
-    "title": "Avengers: Doomsday Fans Think RDJ Just Confirmed Spider-Man Is in MCU Movie, Here\u2019s Why - Yahoo",
-    "artist": "Spider-Man",
-    "source": "Yahoo",
+    "title": "How Zendaya\u2019s Governors Awards Pixie Cut Was Styled - Red Carpet Fashion Awards",
+    "artist": "Zendaya",
+    "source": "Red Carpet Fashion Awards",
     "time": "2026-11-25",
     "image": "",
-    "spotify": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWHViSXgwNG1HaGFnX2QwNmV3TFpCZTZWT21Gc04yVXNITjQ0WWJCMEpWc0tOczJ0dFhLeHgyX2xTeEhGSmRlb0U1ckNSdE1oRUl5ZmpVYkZFNjJsUE9FTnNSRnJNNWJkRXdBa3hiOG5BSnM1MzU2ZzRKdUwydm5UQVhHM3ZYWE5GYlJOVG1pOFdKdjZJMDBVUkNKa2h1QnNk?oc=5",
-    "category": "Movies"
+    "spotify": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcVdkNG5aNU9XQ0k1Y3pFeE1xRlQ3b0czWmxUb0pFcWZOMmhNaWNlU0NwbTBqS2Zma0hEa0NzV190Y0lzSkhoNVVYNUgwRkcyem9nSzhER1I0UUxmXzlfajNkSVl4Z09MemNKWnpQX1VrR3RlODB3UGxOYW0zbDRyVWxianA2ZjJPS3VTNGJ0RXZ2UEh2WnZjVnphNkE4UEtscVlDTllKTkN1QlVxWm45SmxwakxGVlpRUXVIX1NmUW9GMWE0SGc?oc=5",
+    "category": "Zendaya"
   },
   {
-    "title": "Rye",
+    "title": "Rye (Official Video)",
     "artist": "Sondae",
     "source": "YouTube",
-    "time": "2026-11-23",
-    "image": "https://i.ytimg.com/vi/CHgMDcqls9U/hqdefault.jpg",
-    "spotify": "https://youtube.com/watch?v=CHgMDcqls9U",
+    "time": "2026-11-24",
+    "image": "https://i.ytimg.com/vi/Qed8zzp-Wec/hqdefault.jpg",
+    "spotify": "https://youtube.com/watch?v=Qed8zzp-Wec",
     "category": "Music"
   },
   {
-    "title": "A Look Back at Zendaya\u2019s Greatest Red Carpet Triumphs - W Magazine",
-    "artist": "Zendaya",
-    "source": "W Magazine",
-    "time": "2026-11-16",
+    "title": "MOVE B\u00c8LM\u00c8 EPI#158",
+    "artist": "Solange",
+    "source": "YouTube",
+    "time": "2026-11-23",
+    "image": "https://i.ytimg.com/vi/lyx34hDdLVw/hqdefault.jpg",
+    "spotify": "https://youtube.com/watch?v=lyx34hDdLVw",
+    "category": "Music"
+  },
+  {
+    "title": "MOVE B\u00c8LM\u00c8 EPI#157",
+    "artist": "Solange",
+    "source": "YouTube",
+    "time": "2026-11-20",
+    "image": "https://i.ytimg.com/vi/9mk-yHEopUA/hqdefault.jpg",
+    "spotify": "https://youtube.com/watch?v=9mk-yHEopUA",
+    "category": "Music"
+  },
+  {
+    "title": "Robbie Williams showed up at Jay-Z and Beyonc\u00e9\u2019s house, and got turned away - NME",
+    "artist": "Beyonce",
+    "source": "NME",
+    "time": "2026-11-20",
     "image": "",
-    "spotify": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5yeDg1Y2EwaUJCTDJiVUVLTmc4SXA2WHpuWGtFcXhNd0hPR190amF3MW0yVDRMbnk1VEVtTVRfQXB4dkFrLUlBUnBhREQ4S29ZbEtiX2F3b1BPTllqNmRMeWRyTmFDWnFwcURyM09nX05mNmdU?oc=5",
-    "category": "Zendaya"
+    "spotify": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcHVxbGRVRVAxM3dPX2duLTF1Wi1ZeWpTSlJBZzJ4aHA5UTFzNHRWRzBMT3lKMDFHVmVIcFRLWndOd3hGVVBfSm1OV0NWTktUNWttTzRFVU5SVnFTdFFNWDBfb1B4bjdHa2E4TFdVX1Mxa1ZzTlVyTkpmN0x6UHJMeFkxdVpiZC0wRDVudW9UNC1FRHBvX05Zb2U4SDkteW5fbEtFdVNBQkp4TnVDbmZ5ZHF3?oc=5",
+    "category": "Beyonce News"
+  },
+  {
+    "title": "MOVE B\u00c8LM\u00c8 EPI#156",
+    "artist": "Solange",
+    "source": "YouTube",
+    "time": "2026-11-18",
+    "image": "https://i.ytimg.com/vi/R__TZvUG7LE/hqdefault.jpg",
+    "spotify": "https://youtube.com/watch?v=R__TZvUG7LE",
+    "category": "Music"
+  },
+  {
+    "title": "MOVE B\u00c8LM\u00c8 EPI#155",
+    "artist": "Solange",
+    "source": "YouTube",
+    "time": "2026-11-16",
+    "image": "https://i.ytimg.com/vi/Ifkm-Sbzv1w/hqdefault.jpg",
+    "spotify": "https://youtube.com/watch?v=Ifkm-Sbzv1w",
+    "category": "Music"
   },
   {
     "title": "Beyonc\u00e9 Makes Grammys History as First Artist With 100 Nominations - Variety",
@@ -126,12 +207,30 @@
     "category": "Beyonce News"
   },
   {
-    "title": "Wash (feat. HILLARI)",
-    "artist": "Tori Kelly",
-    "source": "Spotify",
+    "title": "Beyonc\u00e9 spills surprising details about intimate wedding to Jay-Z nearly 20 years later - Page Six",
+    "artist": "Beyonce",
+    "source": "Page Six",
+    "time": "2026-11-14",
+    "image": "",
+    "spotify": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPT1B5WTIzcE9ReFRFS3hnMGRXM0IzU3VMTmVUT19UT1J0LV95akpKbGFMZmFETFV5aE9RUGdCaEJONVctZkZyRGhTSFlhelFqT0FiaEJaZ3VhWERyaUdTSnNYVHRVQlRWWS1jUXhGd1gwZFJzWlk5OERBY3kxYXp4VmtlbFF4bWtDOEFlTXFIdFNTbVhRaERVeGlBY1Jtd0Q2VHlCN1p2cXZURm84aUlkWmZENHZmd2U2YmpST3k4Ujc3R1h3YkZuWkI3cU5JdEE?oc=5",
+    "category": "Beyonce News"
+  },
+  {
+    "title": "MOVE B\u00c8LM\u00c8 EPI#154",
+    "artist": "Solange",
+    "source": "YouTube",
     "time": "2026-11-13",
-    "image": "https://i.scdn.co/image/ab67616d0000b2731a5b6a147132898870bdc3a6",
-    "spotify": "https://open.spotify.com/album/3AW3TheYh6k1F1YWRUnsBb",
+    "image": "https://i.ytimg.com/vi/O2ZgAtRO5l4/hqdefault.jpg",
+    "spotify": "https://youtube.com/watch?v=O2ZgAtRO5l4",
+    "category": "Music"
+  },
+  {
+    "title": "MOVE B\u00c8LM\u00c8 EPI#153",
+    "artist": "Solange",
+    "source": "YouTube",
+    "time": "2026-11-12",
+    "image": "https://i.ytimg.com/vi/1sLK09Q_gYw/hqdefault.jpg",
+    "spotify": "https://youtube.com/watch?v=1sLK09Q_gYw",
     "category": "Music"
   },
   {
@@ -144,6 +243,15 @@
     "category": "Music"
   },
   {
+    "title": "Tokyo Olympic bronze medallist Hern\u00e1n Federico Pereyra headlines star-studded Prime Volleyball League Season 5 - ANI News",
+    "artist": "Volleyball",
+    "source": "ANI News",
+    "time": "2026-11-12",
+    "image": "",
+    "spotify": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPWGczQTI1VlNlempGcVpKR09GcWJidTNTYWJNZGpFMncyVzhfUDJKVjJOR2JsdVlPNmdnM2R2dEU2VEVBTWlXRVlEaVBpZXBwQVNOSmFJSGFEVWV4X0R1V0l5Y1o4NDFCSFlpTF9wYl85ajY4V0pqQ0ZGT3BVSUdVNmFQcktMTlU1QU85Y0dGZENBbUROcWs1Q1RrX0sxMHFwTl8yRFdjNzZVRWxLdUVIZF81a1psZmQ5ejNXaGw0dXdpNFZUakpxNWh4djU1al9yLXdHWkxHUWYteHhVbDNZellWSmJQN3JnNE9jQW5yUmlFRVBVMEtna2dSV2c?oc=5",
+    "category": "Sports"
+  },
+  {
     "title": "Beyonc\u00e9 Recreates Sade\u2019s Love Deluxe Album Cover - Pitchfork",
     "artist": "Beyonce",
     "source": "Pitchfork",
@@ -153,48 +261,21 @@
     "category": "Beyonce News"
   },
   {
-    "title": "Beyonc\u00e9 means business. At USC, MBA students will study her empire - Los Angeles Times",
-    "artist": "Beyonce",
-    "source": "Los Angeles Times",
-    "time": "2026-11-10",
+    "title": "Official! Sofia will host the Volleyball Nations League in 2028 - VolleyWeek",
+    "artist": "Volleyball",
+    "source": "VolleyWeek",
+    "time": "2026-11-09",
     "image": "",
-    "spotify": "https://news.google.com/rss/articles/CBMingFBVV95cUxOV2V4b3UxTE9ibkVDVzhhaDAtSVgxUURNSzVKMURDTXVLblRtcVVJbXp0WDlOc3FSYzVxbXJRMGM1UWh4czg2Q2IyY0Q5ZlRVU2piYmw4T2VkbmJZMnYxQ1BuVXc0NUZValg4b0VZQzV5cnpvTk9DZWZ2N2FoSWJCVl92dU1aNjBHYktjRXUtUWE4V2JZdXVtak84QWs3QQ?oc=5",
-    "category": "Beyonce News"
+    "spotify": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdWlEU1QyenFfSklnSFo5YTR4Yy1TR0o1bHMzUFpuT3o5dFBVOGhsU0pLMVVNaVlaYW9CNXltWEowTktROHNpczhFa012SUFjRGc1d1YwYS03MHZaejRzTXdONlhEeE81TThTQm1SZ05aTEtwRFVEUzBTeGNQTXdqS2M4M2hXNHJlQ1ZGQ1luMVNfQy1pakh3UTB2Q3FwVHllS2hV?oc=5",
+    "category": "Sports"
   },
   {
-    "title": "Minecraft billionaire who beat Beyonc\u00e9 and Jay-Z to a Beverly Hills mansion is selling - Fortune",
-    "artist": "Beyonce",
-    "source": "Fortune",
-    "time": "2026-11-03",
-    "image": "",
-    "spotify": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUDc1dHdJcWNnWlU4VDdhbTRJUjRmRXE2WlQ2MTgxc1pQMm5vcXVISXJCQmk5dDlFTS05cFNZWXotYVIySGtUNFJYVHBGRzI0cVVQci1lOERBaS1uN2xjaGV6d1hwNENZMWpKNWliUDd6WHhxSkFJMUd4RGsyVFpKUGxZNXVoZklBdmNjeW13MEpRTmhCMFdkQVpFSVBGMmpFY0Zsb1lMVmRweDdOVE00NGJFRXd5OFJvcExHRTMzUmk0RlRHcGlZN0hnTnJZazROZWRZUUhmeHo5REVhcEE?oc=5",
-    "category": "Beyonce News"
-  },
-  {
-    "title": "petal (a cappella)",
-    "artist": "Ariana Grande",
+    "title": "MOVE B\u00c8LM\u00c8 EPI#152",
+    "artist": "Solange",
     "source": "YouTube",
-    "time": "2026-10-30",
-    "image": "https://i.ytimg.com/vi/aqKj0hy56UE/hqdefault.jpg",
-    "spotify": "https://youtube.com/watch?v=aqKj0hy56UE",
-    "category": "Music"
-  },
-  {
-    "title": "petal (angry live version)",
-    "artist": "Ariana Grande",
-    "source": "YouTube",
-    "time": "2026-10-30",
-    "image": "https://i.ytimg.com/vi/OBHr7G-kvAo/hqdefault.jpg",
-    "spotify": "https://youtube.com/watch?v=OBHr7G-kvAo",
-    "category": "Music"
-  },
-  {
-    "title": "petal (a cappella)",
-    "artist": "Ariana Grande",
-    "source": "YouTube",
-    "time": "2026-10-30",
-    "image": "https://i.ytimg.com/vi/EeilCruejQk/hqdefault.jpg",
-    "spotify": "https://youtube.com/watch?v=EeilCruejQk",
+    "time": "2026-11-08",
+    "image": "https://i.ytimg.com/vi/UxzSsHB4bBs/hqdefault.jpg",
+    "spotify": "https://youtube.com/watch?v=UxzSsHB4bBs",
     "category": "Music"
   }
 ]
