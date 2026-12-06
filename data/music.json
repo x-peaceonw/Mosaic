@@ -1,11 +1,74 @@
 [
   {
-    "title": "USC's business school to offer 'The Business of Beyonc\u00e9' class - KCRA",
+    "title": "But seek first his kingdom and his righteousness, and all these things will be given to you as well.",
+    "artist": "Matthew 6:33",
+    "source": "OurManna",
+    "time": "2026-12-06",
+    "image": "",
+    "spotify": "http://www.ourmanna.com/",
+    "category": "Faith"
+  },
+  {
+    "title": "Currently featured on beyonce.com",
     "artist": "Beyonce",
-    "source": "KCRA",
+    "source": "beyonce.com",
+    "time": "2026-12-06",
+    "image": "https://cdn.sanity.io/images/fvrrd1kn/production/b3b9cafcaa5992600b483529afb9a6b4c7124a7e-1200x630.png?w=1200",
+    "spotify": "https://beyonce.com",
+    "category": "Beyonce News"
+  },
+  {
+    "title": "Zendaya Goes Pantless for Latest Dune: Part Three Press Tour Look in Berlin - E! News",
+    "artist": "Zendaya",
+    "source": "E! News",
     "time": "2026-12-05",
     "image": "",
-    "spotify": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWEhYbDVUUFNONjU2OTN5cTVaTVV0UUtsRWcyd3BrY0gzS2NCQUNqdHQxMVRHRDBUN3o5X0NMTkVLSy1JdW9nSnhJUkpQeWRsQ2ZDSklfRW5kcUFzYnhuUms5c2VoRlRqVkNIWi1vbjZyYVNyaUJveC1XcnJlMVJrYkVvdEJNdw?oc=5",
+    "spotify": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdmc1MHJ6UW01cDNUeU9MakN0UlNRc1NsaGs5VUhPUW9SdXYtRGMxYWs3dTJUOVJ1UnhDLUxQNWFabjE2RndXTDNmaWYxMUpXRlU1d0ptYjR6OFFrSEVYX0VPUlIyUzRTc0x4a0NiNUlYT2pRc0EtRi02SUtGemhkVzRLVVhPZ0Q5RnVOZTVSN1pPNkZYdXVaR0h6bEswcWRfQnRQYw?oc=5",
+    "category": "Zendaya"
+  },
+  {
+    "title": "Zendaya Continues Her \u2018Dune\u2019 Method Dressing With 2 Custom Looks in Berlin - ELLE",
+    "artist": "Zendaya",
+    "source": "ELLE",
+    "time": "2026-12-05",
+    "image": "",
+    "spotify": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUWlwT0NGYXhkY1ZnVHc5MlhzVURobjFnRW1KQTZDdTlERzNCeklrcmpkTUNjc0hKVVVXMUpjSlVIaXdkWldNaWdURFFXcXFpbTNsZDRHSHFqel9od2xmYWF5eEs0aVk0U05oc1RPWVJrcnVZRHBHX3BzeHZjWWpMOHRIcDNwaWt1N01FWkttV0x2Vkd4Rnl4d2I4ZHR0UUE?oc=5",
+    "category": "Zendaya"
+  },
+  {
+    "title": "\u2018Spider-Man: Brand New Day\u2019 Sets Up \u2018X-Men\u2019 In Another Way - Gizmodo",
+    "artist": "Spider-Man",
+    "source": "Gizmodo",
+    "time": "2026-12-05",
+    "image": "",
+    "spotify": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNEYxanIwTmZxeVFGNzZxbWFraE53WU1QSHl0NVoxYUtoTVdmSkxkVkZQUThFV1pLR01GbjJFVG9YOFROZHhXQXlTS3ZsQjNfdi1qS1NzVTFwZXBDazhZWmQ0NTU3QmUzZWdrcG9NdzUwelpkWDNIdF9IVFY5cGQ4eWtQaW9BelU5ajNtMA?oc=5",
+    "category": "Movies"
+  },
+  {
+    "title": "\u2018Violent Night 2\u2019 Eyes Third Place at Box Office as \u2018Spider-Man: Brand New Day\u2019 Returns in Sleepy Weekend - The Hollywood Reporter",
+    "artist": "Spider-Man",
+    "source": "The Hollywood Reporter",
+    "time": "2026-12-05",
+    "image": "",
+    "spotify": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVDAwc3ZHV2JlSXZnSml0eUktLW1qZmtFZnpBbDRpYnQ5M2twcWdvc0h0MXMxUUhzY2JERmtnbXVvWHdfbVpfYUVjSWpkUUF5b0o3VUVGWjlXUHYxTFZfSUdkYU16NWphSVhicnNGYWpNQjhWa1BpanQxOXBGdXZTdXJBQ0pUbzF2V2JjNjZ1b0J6ZDlQTWV0QkxrS0tmbzIzNDJxVUwtM3BIcDZ3NVJORmhBS2tXd01kR0NkYlJqQXo?oc=5",
+    "category": "Movies"
+  },
+  {
+    "title": "Tom Holland\u2019s MCU Spider-Man May Merge With \u2018Spider-Verse\u2019 Miles Morales - Forbes",
+    "artist": "Spider-Man",
+    "source": "Forbes",
+    "time": "2026-12-05",
+    "image": "",
+    "spotify": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRWhQMEFTX3VGOUxZRlBqcjhqbXF3UWQwakpkcER5Vm9CcEwzV0Q3aU1BOEYtdVB6WTN0SVhWaG9SLVpUYzFTMHNIOFJGR2FlcklucGhuNjBXYjEzODdUcVpJZmNhcGhQR1VyZ1VsekZjdFRVTGpPTWgtdG92VGJXUkE5aDRwREgxTV9OUloxcTZSMkVKV3Q1QjhudTNUNmJWTU5mWFVVbDJ1b1M5NE9uRTluazlReGw0VGxUYw?oc=5",
+    "category": "Movies"
+  },
+  {
+    "title": "USC's business school to teach course on Beyonc\u00e9 - New York Post",
+    "artist": "Beyonce",
+    "source": "New York Post",
+    "time": "2026-12-05",
+    "image": "",
+    "spotify": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMG1RZmVKSlI4Z2RMckstWFl0LVl5TktMU2tnQUJvMDBPVDYwdmNWSWN0Nlk0SV9tT0N4MlpmdksyZERkOFo2Z0Y4VGhXODhaclV3VXMzdEFIYU5IeVp5eXFSekdNSEc3UVhub0RNWFFwdjlJbjdVRjdiOG4xM1pWLW5GdEdqNWl2SGgtcERjTQ?oc=5",
     "category": "Beyonce News"
   },
   {
@@ -15,24 +78,6 @@
     "time": "2026-12-05",
     "image": "",
     "spotify": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcnhONzl3NWg1UzhPalRtTUJ5Tml3TmxWSzlOMGVmTmluSklvaWdCQ0dBVEliUTV4UlZhVTFJaDlNUnJjZFlUVTQ3cjVOUGk1ZnlLSUE4bWxrMWZhR2xpS2VHZXNYaWMxeDVpQjVIX2tjYU9KQTlwUzlocU9DUE9abjFsMHhxcUVDWWVRM0duOW1wX2hzUlJsR1RaRU5FVHE2b0xMc3dPdkltcXJtdzVEa3lhVFhnbFd1MWNTSlZnRlFEd1ZOTUY2S2x0SnJTMDVm0gHkAUFVX3lxTE5paVNvTS1INjBteG5EYk9UN214YUNURnVydlEyMDdmX2dxRUVnNUtpblk3UlJIR1FWYWJyUWhVQnNnX1pmR2ZJQVhXXzJZTG9CN2RZejdTdFVqSlpMOXlOQ1R0TWZVNjg0dHdscmlFV2VvQVpIQVd0T05WOTd5NmVTZ1B4M09fdDlrS0hFSFFmVXhnYjJUaEVtc281bnFod3N1cEtSZGllcmpGTkpFYkRyTkJqTTI0ZEZHTjNoNDBkTW9UN1Fsa0RidUhxY09pU1V1c0I2UFB4cm9xdXk3NEJNMzFZZQ?oc=5",
-    "category": "Beyonce News"
-  },
-  {
-    "title": "I remain confident of this: I will see the goodness of the lord in the land of the living.",
-    "artist": "Psalm 27:13 ",
-    "source": "OurManna",
-    "time": "2026-12-05",
-    "image": "",
-    "spotify": "http://www.ourmanna.com/",
-    "category": "Faith"
-  },
-  {
-    "title": "Currently featured on beyonce.com",
-    "artist": "Beyonce",
-    "source": "beyonce.com",
-    "time": "2026-12-05",
-    "image": "https://cdn.sanity.io/images/fvrrd1kn/production/b3b9cafcaa5992600b483529afb9a6b4c7124a7e-1200x630.png?w=1200",
-    "spotify": "https://beyonce.com",
     "category": "Beyonce News"
   },
   {
@@ -63,48 +108,21 @@
     "category": "Movies"
   },
   {
+    "title": "'Spider-Man' re-release shocks with major 'Avengers,' 'X-Men' reveals - USA Today",
+    "artist": "Spider-Man",
+    "source": "USA Today",
+    "time": "2026-12-04",
+    "image": "",
+    "spotify": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNlNTd0dwWWpWUVNUczJ3QXNBaXRZZndmZS15RmdiaFFzY1pidk5vV09kS2tWcDRreV9zT01FOFRjbzBrVDZkOV9TQUV6MXhkUmNZdHFxZ1QtcHYyV1ZUT1hEZVBFVnpFZXBnS3Q4X0JRTDdmSThBeFpSN3hyWGFBNVJ3djBqRXo5eU1mMTFfMmgwQms4YTVLNHZINWl3eXNPNTRnVTFBR1F3djlfZ090NU5pbnZyR2pyQlNzaTRIRGk0TkU?oc=5",
+    "category": "Movies"
+  },
+  {
     "title": "Spider-Man: Brand New Day Officially Sets Streaming Release Date - IMDb",
     "artist": "Spider-Man",
     "source": "IMDb",
     "time": "2026-12-04",
     "image": "",
     "spotify": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBlNXFRZURzSFhUYXBfRlE0S1BwSmZzTHJuQkZzek84MUEtODBjaHplZ0V1aVMyZWpGc3BmdDMyRGhqSTVxOEpGR2FmMXpRYy1lS0F2eHpVaGpNS3B6clhxUlFlanNLRFk?oc=5",
-    "category": "Movies"
-  },
-  {
-    "title": "First Trailer for Spider-Man: Beyond the Spider-Verse Showing in Certain Spider-Man: Brand New Day Screenings - IGN",
-    "artist": "Spider-Man",
-    "source": "IGN",
-    "time": "2026-12-04",
-    "image": "",
-    "spotify": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbUY2dmllbEtEWEpEZ1pVY0tsU3RTSWhVLS1nNHVNa29mSlVSdDZnOGFOelp5RG12YmRCZ2VpYVJ0Vi13RUVOaXFxTDU1S3FRVDR3NHk0VlVWOHFQZG5tbC1xeHg5cDRQTjhDVE45bmdDZC16S3RQVzZxV29mblI0R3RMVTMxbUQySF9XR3lkOEg4b2wxcmdyMDZxNmFvRm1lbzRMRWJZRGZJLWlGYUt0YXNHTmIxTUFNSmxkaVdydFdYUnVEbmtJRFR4NXVQSFFMMVE?oc=5",
-    "category": "Movies"
-  },
-  {
-    "title": "Watch: \u2018Spider-Man: Beyond the Spider-Verse\u2019 Official Poster and Teaser Revealed - Animation Magazine",
-    "artist": "Spider-Man",
-    "source": "Animation Magazine",
-    "time": "2026-12-04",
-    "image": "",
-    "spotify": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWEJnZXFma2t5Z0dWaXVqbU5DQy1ON1hMYlMyVTlTVXVTZVp4M0swTUFnMmNhQWZfMTJuN3ZsRFJGNmZRVk5KRndPakdSOUpiVEI0ckFkY3RmSmxBQ1ZsYlZYazJDQVRFcFZWRTFFR0xjRkh4aVlTdHlpbTVsLUVxdjBCVF9CVGVYcDZTSmRHWXJ0TFZ0Y2hsX2FyV2ZFaV91bUJnMw?oc=5",
-    "category": "Movies"
-  },
-  {
-    "title": "Spider-Man: Beyond the Spider-Verse Officially Reveals New Teaser and Story Details - Polygon.com",
-    "artist": "Spider-Man",
-    "source": "Polygon.com",
-    "time": "2026-12-04",
-    "image": "",
-    "spotify": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaHVCZWhHZ3VCUF80THFHMFlOakhySFRPUlhSS0c3TnY5aXVTNW9NNGx2NV9iR1JId0pjcWRuRWNSRDdGamtQSDZ5TDZRNUc4RVlVcWVjTlFKTlJNVkhSbG5sWWc1MjNHbC1nMGxyQ2ItMGt1S1VTdXlKUzFsVFNETldDMEZkS1JaRm5ZNjJtb28xWUNPbFE?oc=5",
-    "category": "Movies"
-  },
-  {
-    "title": "Forget 'Endgame', This Is Now The Best Marvel Movie Since 'The Winter Soldier' | Review - MovieWeb",
-    "artist": "Spider-Man",
-    "source": "MovieWeb",
-    "time": "2026-12-04",
-    "image": "",
-    "spotify": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5NTXE1QUxRYkdRMFdJbk15OElfSWZRM1lGWllERFdXZFlwSFdmbHRkUGhOTHRINWVjQzRTdUlQNmNXTi1CTjNwWVdhSXVrajZ3UTlTcmJsNW5zTTV3ektMTFZ0QVltSU5ucEVOcVBOSEU?oc=5",
     "category": "Movies"
   },
   {
@@ -144,21 +162,12 @@
     "category": "Music"
   },
   {
-    "title": "A Visual History of Zendaya\u2019s Method Dressing - Vogue",
+    "title": "Zendaya on \u2018Dune: Part 3,\u2019 Married Life, Teasing-As-Love-Language, and (Much) More - Vogue",
     "artist": "Zendaya",
     "source": "Vogue",
     "time": "2026-12-03",
     "image": "",
-    "spotify": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ISl9LSWlBRXVqMFhXMFhId05EMFdDSVR2V2NSbVBqam84QzFNZTcxMU5DajRON2ExeHJxOGRuNEhSazFTVnNsYW1zSlJEQk51b2swc0trMm9kZGtDeDk2YTVVODdMdUI5SU55Y1pB?oc=5",
-    "category": "Zendaya"
-  },
-  {
-    "title": "Zendaya Wore 2 Custom Looks at the \u2018Dune: Part Three\u2019 L.A. Premiere - ELLE",
-    "artist": "Zendaya",
-    "source": "ELLE",
-    "time": "2026-12-03",
-    "image": "",
-    "spotify": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNDNxclZnU1NubFJ3V1ZYakxaU0VUdmRMb0Z4MHppMjMxakF2dGNQNG1yVjdRM0U5WFhVamJ0QWFUdERQRmgwNXFTOXVSNlhrczdjYU80WmtULTRuSWxiNnNvNjJsY2RFNnJ5ZWZQTjBqRnZUOVhrenlMWjVoN0FOVUd2cS16Nlk5TURjblZOWHpQWHZ3?oc=5",
+    "spotify": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1jd2hDemNkaE5Zcm9Wb1ZTUUhadkRGMUk3eFMtcXBrTEZDYTJSRldrb2tKTmNPTDY3QWpnX3hOTDZ2N0QxRW5NVjVuRHFkTXlFTkFfNnVIWldXaDRQR09tbkg0M0RELW9BZ0kwdlViY1YzWjQ?oc=5",
     "category": "Zendaya"
   },
   {
@@ -180,30 +189,21 @@
     "category": "Zendaya"
   },
   {
-    "title": "Zendaya's Most Unforgettable 2026 Red Carpet Looks, From 'The Drama' to 'Dune: Part Three' - Complex",
-    "artist": "Zendaya",
-    "source": "Complex",
-    "time": "2026-12-03",
-    "image": "",
-    "spotify": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYUMtOUJKX0l2TnVCejBuRXJkUWZzTDUyNlQwaVhzazNIODJmUUxIbFFScE80eEpkSHVjemxNbXZoWVRYMzlzaFZ2RDRGdkxkaHNyZjdtLWN0NlJWRjdBWHlQRHg1Y2l2cTlXamhBX0xvN014ZENPT201S1k5d01hVGdqbXQ5SmRyVFpNeEd3?oc=5",
-    "category": "Zendaya"
-  },
-  {
-    "title": "Zendaya Recalls Being \u2018F--king Cooked\u2019 After Struggling to Style Her Pixie Cut by Herself - People.com",
+    "title": "Zendaya Brings Sci-Fi Glamour to \u2018Dune: Part Three World\u2019 Premiere in 2 Futuristic Outfits - People.com",
     "artist": "Zendaya",
     "source": "People.com",
     "time": "2026-12-03",
     "image": "",
-    "spotify": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcjdYRUswVE5xUGplV09Gb3RlektuT25IWW5nUWgxTGs1ci1MaHhmMmlieVl1OFRSRmhpOVhzaEVHMTFROVROTXUzRmNsUmphc2xWMVo2bWVTV3FzUy1rcEkxc2JzaFhoMjlQaHFFWTVtUmN2a0diYTNYN0NMNU52Q0MxdW1lN1dKUkZsQzVWN2J0QQ?oc=5",
+    "spotify": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1TX1BZUkM3eEwwdkZ4bnh6d2M1X3VXMk4xRk1tajgtdzBkeW5jdEcwRFpZZnRoQ2EySGJ5WmZhUUZnb1ZRT3N2LTFPWnQ5OV8ydVRSSmdPaXQ0T3BjV3B0SnBSci1uVVdoZF9xbGZFcy1URGlDLTI0?oc=5",
     "category": "Zendaya"
   },
   {
-    "title": "Idris Elba reveals his favorite onscreen kiss: \u2018I\u2019m not saying Beyonc\u00e9\u2019 - Entertainment Weekly",
+    "title": "BEYONC\u00c9 - FILM RENAISSANCE FULL HD - Howl.Link",
     "artist": "Beyonce",
-    "source": "Entertainment Weekly",
-    "time": "2026-12-03",
+    "source": "Howl.Link",
+    "time": "2026-12-02",
     "image": "",
-    "spotify": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQk9IRVF1eW52S240THZYU0dFdnh0TU81RnlCS1NsVUphZ0xFN1U1SWs1V0JldWt6emVydlVmblpvTkczaDJaNU9GdkZrTGxFZDFSeUE1dlpoeWdRdHItNjV4dlhiMGVhcEctZXlIcFZwQlA0UklURG9ROW51TG1IWWwtWjhfQWRJUHZSUXgtV2ZFdw?oc=5",
+    "spotify": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9fWWZpRGs5TmRlQUV1NDF5SUUwLWYtWWl4RThQci1jRHNpLVQ2QmhObXcwQmFvZWlnYkMw?oc=5",
     "category": "Beyonce News"
   },
   {
@@ -216,21 +216,12 @@
     "category": "Music"
   },
   {
-    "title": "Rye (Official Video)",
+    "title": "Rye",
     "artist": "Sondae",
     "source": "YouTube",
-    "time": "2026-11-24",
-    "image": "https://i.ytimg.com/vi/Qed8zzp-Wec/hqdefault.jpg",
-    "spotify": "https://youtube.com/watch?v=Qed8zzp-Wec",
-    "category": "Music"
-  },
-  {
-    "title": "Jhen\u00e9 Aiko - Ark to Agartha (A Westside Whimsy Experience)",
-    "artist": "Jhene Aiko",
-    "source": "YouTube",
-    "time": "2026-11-17",
-    "image": "https://i.ytimg.com/vi/tAICOvxSplA/hqdefault.jpg",
-    "spotify": "https://youtube.com/watch?v=tAICOvxSplA",
+    "time": "2026-11-23",
+    "image": "https://i.ytimg.com/vi/CHgMDcqls9U/hqdefault.jpg",
+    "spotify": "https://youtube.com/watch?v=CHgMDcqls9U",
     "category": "Music"
   },
   {
@@ -250,5 +241,14 @@
     "image": "https://i.ytimg.com/vi/1e1lzvEZfWk/hqdefault.jpg",
     "spotify": "https://youtube.com/watch?v=1e1lzvEZfWk",
     "category": "Music"
+  },
+  {
+    "title": "Tokyo Olympic bronze medallist Hern\u00e1n Federico Pereyra headlines star-studded Prime Volleyball League Season 5 - ANI News",
+    "artist": "Volleyball",
+    "source": "ANI News",
+    "time": "2026-11-12",
+    "image": "",
+    "spotify": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPWGczQTI1VlNlempGcVpKR09GcWJidTNTYWJNZGpFMncyVzhfUDJKVjJOR2JsdVlPNmdnM2R2dEU2VEVBTWlXRVlEaVBpZXBwQVNOSmFJSGFEVWV4X0R1V0l5Y1o4NDFCSFlpTF9wYl85ajY4V0pqQ0ZGT3BVSUdVNmFQcktMTlU1QU85Y0dGZENBbUROcWs1Q1RrX0sxMHFwTl8yRFdjNzZVRWxLdUVIZF81a1psZmQ5ejNXaGw0dXdpNFZUakpxNWh4djU1al9yLXdHWkxHUWYteHhVbDNZellWSmJQN3JnNE9jQW5yUmlFRVBVMEtna2dSV2c?oc=5",
+    "category": "Sports"
   }
 ]
