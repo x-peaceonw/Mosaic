@@ -1,5 +1,176 @@
 [
   {
+    "title": "the eternal sunshine tour live",
+    "artist": "Ariana Grande",
+    "source": "Spotify",
+    "time": "2026-12-12",
+    "image": "https://i.scdn.co/image/ab67616d0000b273d9dcf8e716f8c807316f31a0",
+    "spotify": "https://open.spotify.com/album/7rev9A5zf1NARRNtIG7Eh7",
+    "category": "Music"
+  },
+  {
+    "title": "thank u, next (live from the eternal sunshine tour)",
+    "artist": "Ariana Grande",
+    "source": "YouTube",
+    "time": "2026-12-12",
+    "image": "https://i.ytimg.com/vi/OAac8rA-C5Y/hqdefault.jpg",
+    "spotify": "https://youtube.com/watch?v=OAac8rA-C5Y",
+    "category": "Music"
+  },
+  {
+    "title": "hampstead (live from the eternal sunshine tour)",
+    "artist": "Ariana Grande",
+    "source": "YouTube",
+    "time": "2026-12-12",
+    "image": "https://i.ytimg.com/vi/vJ8-qUkKQrs/hqdefault.jpg",
+    "spotify": "https://youtube.com/watch?v=vJ8-qUkKQrs",
+    "category": "Music"
+  },
+  {
+    "title": "yes, and? (live from the eternal sunshine tour)",
+    "artist": "Ariana Grande",
+    "source": "YouTube",
+    "time": "2026-12-12",
+    "image": "https://i.ytimg.com/vi/qwvHYiLiA8Y/hqdefault.jpg",
+    "spotify": "https://youtube.com/watch?v=qwvHYiLiA8Y",
+    "category": "Music"
+  },
+  {
+    "title": "just like magic (live from the eternal sunshine tour)",
+    "artist": "Ariana Grande",
+    "source": "YouTube",
+    "time": "2026-12-12",
+    "image": "https://i.ytimg.com/vi/5PTuEiKrISM/hqdefault.jpg",
+    "spotify": "https://youtube.com/watch?v=5PTuEiKrISM",
+    "category": "Music"
+  },
+  {
+    "title": "the boy is mine (live from the eternal sunshine tour)",
+    "artist": "Ariana Grande",
+    "source": "YouTube",
+    "time": "2026-12-12",
+    "image": "https://i.ytimg.com/vi/O-v7ZJaPB08/hqdefault.jpg",
+    "spotify": "https://youtube.com/watch?v=O-v7ZJaPB08",
+    "category": "Music"
+  },
+  {
+    "title": "positions (live from the eternal sunshine tour)",
+    "artist": "Ariana Grande",
+    "source": "YouTube",
+    "time": "2026-12-12",
+    "image": "https://i.ytimg.com/vi/sqfHvDXlx3Q/hqdefault.jpg",
+    "spotify": "https://youtube.com/watch?v=sqfHvDXlx3Q",
+    "category": "Music"
+  },
+  {
+    "title": "imperfect for you (live from the eternal sunshine tour)",
+    "artist": "Ariana Grande",
+    "source": "YouTube",
+    "time": "2026-12-12",
+    "image": "https://i.ytimg.com/vi/AA2GI4gPbrw/hqdefault.jpg",
+    "spotify": "https://youtube.com/watch?v=AA2GI4gPbrw",
+    "category": "Music"
+  },
+  {
+    "title": "thank u, next (live from the eternal sunshine tour)",
+    "artist": "Ariana Grande",
+    "source": "YouTube",
+    "time": "2026-12-12",
+    "image": "https://i.ytimg.com/vi/655FVNQdUX8/hqdefault.jpg",
+    "spotify": "https://youtube.com/watch?v=655FVNQdUX8",
+    "category": "Music"
+  },
+  {
+    "title": "past life (live from the eternal sunshine tour)",
+    "artist": "Ariana Grande",
+    "source": "YouTube",
+    "time": "2026-12-12",
+    "image": "https://i.ytimg.com/vi/5wSjVjTTeSM/hqdefault.jpg",
+    "spotify": "https://youtube.com/watch?v=5wSjVjTTeSM",
+    "category": "Music"
+  },
+  {
+    "title": "dangerous woman (live from the eternal sunshine tour)",
+    "artist": "Ariana Grande",
+    "source": "YouTube",
+    "time": "2026-12-12",
+    "image": "https://i.ytimg.com/vi/BZjFuSpBcy4/hqdefault.jpg",
+    "spotify": "https://youtube.com/watch?v=BZjFuSpBcy4",
+    "category": "Music"
+  },
+  {
+    "title": "Zendaya and Timoth\u00e9e Chalamet Leave Arrakis and Enter The Matrix - Vogue",
+    "artist": "Zendaya",
+    "source": "Vogue",
+    "time": "2026-12-12",
+    "image": "",
+    "spotify": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTHpveUNvWHRseUowQTc3NkxLczRZX2RKMVZJM0lidnBvdGQtZ284ZTU4T09JbUFfVE1DaEdZcllKbUM2MjBpWS1UQVo5aDVOU2tvT19sUWNhSFg2OWJzSlY4Rng2T0U4bXl5eEh5YTg3U3ZmRGtzZ09TcmRUaXo2N3VNSldoMTQ5MmNDcDZJQmlSVEFaZmV2UEp4M0NMV2RBVS1jbU5HdWg?oc=5",
+    "category": "Zendaya"
+  },
+  {
+    "title": "Zendaya and Timoth\u00e9e Chalamet\u2019s BFF Style Has Been Extra Good Lately - Harper's BAZAAR",
+    "artist": "Zendaya",
+    "source": "Harper's BAZAAR",
+    "time": "2026-12-12",
+    "image": "",
+    "spotify": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQT00yOWpSTEd4bzh3ckdOUVJPeTcyMEQySjhxeTRVME1UOTA4ajdlM2RoRE9Wb05ESERBSDJna2s0OXJqQlZJdkpQZkhnQmZxY1V6N1h4RTBtQV9NbzJ6cThlNVRSMHFib2NqcVYyVFktb3VVV2ZZVFY0YmxFaUNxVElaRjRzbWptYzE3eDhLRDlGNTlZWFRkZW9LcmtaWVpveDB2QVZNc3VOMzQ2LW5vUjVKeFJKLVVTMGFv?oc=5",
+    "category": "Zendaya"
+  },
+  {
+    "title": "Zendaya's Cropped Leather Khaite Outfit Finds an Unexpected Style Twin in 'Dune' Co-Star Timoth\u00e9e Chalamet - Marie Claire",
+    "artist": "Zendaya",
+    "source": "Marie Claire",
+    "time": "2026-12-12",
+    "image": "",
+    "spotify": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeHIxdXZ1Z3ZqRHctNDFUbmVLUjhxYnFGNnBwX0R6OVhTZGRJU1hPdzBnS3UyZGpoMDZhb2dUQWpub3BGSTR2T1JJWmZVdGZ1V3IteVZjSTZORkplMWl6ZXpHclpCdDZJWkJFQWhBdDlzQ0pyRWdaS3VIX1pWRUFaSVAzTnFNSEJKLVpqdVNBaVp1SmpnbHBIMlpYUjc4M184SUdEM1MtMGZPUQ?oc=5",
+    "category": "Zendaya"
+  },
+  {
+    "title": "Spider-Man: No Way Home Star Andrew Garfield Reveals Whether He's In Avengers: Doomsday - ComicBookMovie.com",
+    "artist": "Spider-Man",
+    "source": "ComicBookMovie.com",
+    "time": "2026-12-12",
+    "image": "",
+    "spotify": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbENPbHNTOVU4MUl0VmNNSjgxRmxadnNtRDdmMEJ6LU5KS096MkRDcXpXOWxiVE9aekVQcGRWOHNwdWE1T01YZkhkN0tHeFFGQUVBWG5YdTd2QUtGNXhHSHJqLXpWbDVwcnZKc0ExZ3VvZldfNU5OZjNfbkM3UDNsMmhIX3VZWW9lNW5yT3RWVnZOdm5zQXdSMEU5NG1YOG1acXBwTzNFSTBvcS1tQUlkRkdoNjRJMlU5eWkzYm80RlZBV2hBeGpudUc0ZDhvdUJmMkJsbEhQZ280Qzl0NHVZ?oc=5",
+    "category": "Movies"
+  },
+  {
+    "title": "Tom Hardy's New Venom Movie Can Finally Fix Sony's Biggest Spider-Man Problem - ScreenRant",
+    "artist": "Spider-Man",
+    "source": "ScreenRant",
+    "time": "2026-12-12",
+    "image": "",
+    "spotify": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQalZCcFdHRk40bzhkVXdEMXlZMFptSnVoQmFXSFlJRFdHakJvTEZjRmpsdWFNUEZHOXBkRDViN2s2UVF2dlIxMmhvVWcxQ3JhUGZWSEtxaFJLd3A5U0N2VWpYNGdfbUJXakhaMnFLSmxKR2tWRGlkZFphdHJ5MGRFRS1DbUF6Qy1LTzRXY0p1Q2k1aV9VTFE?oc=5",
+    "category": "Movies"
+  },
+  {
+    "title": "Tom Holland's Spider-Man 5 Just Got an Encouraging Update From Marvel's Destin Daniel Cretton's Upcoming Naruto Movie Production - The Direct",
+    "artist": "Spider-Man",
+    "source": "The Direct",
+    "time": "2026-12-12",
+    "image": "",
+    "spotify": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRkJva3lVcTVncVg0RkE4dno5cHd6OXpPOTU5UllMTlMtRktINC1tSTljRTdpLXNKam5PWWtyQWVQMzM5NTFGTnV2OF8xTWdoYl9YVGlrS1dhdUhta3FSVEltLVBKNi05REVNSXg3bWVhbl9jZVFyemxDVUppam1XWFM0MXZlQ0djTnBqdkJKSVNWZnJZ?oc=5",
+    "category": "Movies"
+  },
+  {
+    "title": "Know therefore that the Lord your God is God; he is the faithful God, keeping his covenant of love to a thousand generations of those who love him and keep his commandments.",
+    "artist": "Deuteronomy 7:9",
+    "source": "OurManna",
+    "time": "2026-12-12",
+    "image": "",
+    "spotify": "http://www.ourmanna.com/",
+    "category": "Faith"
+  },
+  {
+    "title": "Currently featured on beyonce.com",
+    "artist": "Beyonce",
+    "source": "beyonce.com",
+    "time": "2026-12-12",
+    "image": "https://cdn.sanity.io/images/fvrrd1kn/production/b3b9cafcaa5992600b483529afb9a6b4c7124a7e-1200x630.png?w=1200",
+    "spotify": "https://beyonce.com",
+    "category": "Beyonce News"
+  },
+  {
     "title": "Method dressing: Zendaya shows she is fashion\u2019s MVP in coveted McQueen look at Dune premiere - The Guardian",
     "artist": "Zendaya",
     "source": "The Guardian",
@@ -9,75 +180,21 @@
     "category": "Zendaya"
   },
   {
-    "title": "New 'Spider-Man' Movie Trailer Officially Makes History 6 Months Ahead of Release - IMDb",
+    "title": "Avengers: Doomsday Just Gave Spider-Man Fans a Huge Reason to Expect Tobey Maguire\u2019s Return - Yahoo",
     "artist": "Spider-Man",
-    "source": "IMDb",
+    "source": "Yahoo",
     "time": "2026-12-11",
     "image": "",
-    "spotify": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBIVXlUWTBTSndTUHEtcWxKTEhBbkI1WVFWSklNOTh2X2RpNnJRQXhYVDd4d2gtMFEzX1JvVkdzbWpLQlhUeWFhSGJ5dTFaN2F1NGZCRG55a1RGc0g4cG04Qkdkc3ZVRTA?oc=5",
+    "spotify": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOS1M2b3lZWmdNWFRxc2RLWTZfdzZaeld2WTUyU3RFSC1LclU4WFEyVWtHY2VhLTYtSDdRSDhsZGx4YUFPTFNhNmRTQVUwZGU2X1V0ZzAyQnRlenRhdmdCVGZ4R3dzX1JFOEFRdWE3a0ZwMTByREZ5OUFzaUhTdy1hY19MTTF4cUZyRlk0ZmE5MFVmSHJfb1c1ZkpDelNvT1pPZnE4?oc=5",
     "category": "Movies"
   },
   {
-    "title": "Everyone who does evil hates the light, and will not come into the light for fear that their deeds will be exposed. But whoever lives by the truth comes into the light, so that it may be seen plainly that what they have done has been done in the sight of God.",
-    "artist": "John 3:20-21",
-    "source": "OurManna",
+    "title": "Beyond the Spider-Verse and Every Other Spider-Man Movie or Show in the Works - IGN",
+    "artist": "Spider-Man",
+    "source": "IGN",
     "time": "2026-12-11",
     "image": "",
-    "spotify": "http://www.ourmanna.com/",
-    "category": "Faith"
-  },
-  {
-    "title": "Currently featured on beyonce.com",
-    "artist": "Beyonce",
-    "source": "beyonce.com",
-    "time": "2026-12-11",
-    "image": "https://cdn.sanity.io/images/fvrrd1kn/production/b3b9cafcaa5992600b483529afb9a6b4c7124a7e-1200x630.png?w=1200",
-    "spotify": "https://beyonce.com",
-    "category": "Beyonce News"
-  },
-  {
-    "title": "Zendaya resurrects Lady Gaga\u2019s iconic Alexander McQueen look at \u2018Dune: Part 3\u2019 UK premiere - Page Six",
-    "artist": "Zendaya",
-    "source": "Page Six",
-    "time": "2026-12-10",
-    "image": "",
-    "spotify": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNX2twQ1RNX09DanJCbFNZRVZvM0o5WGs2c3JpcW5hWUFkSlZNcGpEdlZuakdTdGtEWU9lOFRkZ2ZQaC1mUi13UWJSbDlQNXRPQ1JoQzJFRVNPUW1sUDR1UDhJa2d0RUc5UFpXZVpTb1BOeUlXYnNEWVctWHR6Mkc5aFdfRzAxRldPRUtfVUpQUHdlSllEeFZWOExfUFJ6dmd3dnNVeE9Hck5Ealk?oc=5",
-    "category": "Zendaya"
-  },
-  {
-    "title": "Zendaya\u2019s Archival Alexander McQueen Look for the Dune: Part Three Premiere Was Only Worn for 10 Minutes and Came with a \u2018Guard\u2019 - People.com",
-    "artist": "Zendaya",
-    "source": "People.com",
-    "time": "2026-12-10",
-    "image": "",
-    "spotify": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTXNUUEYwanVtRjVPaGRwMlhwUUFKdmR3S1VLVTItbGNpdVJsX1RDMXJDbXVpQTUxLU5sWUJmQXhBQnVPUFE1cUpoaklQOVlZZnlTN0R4WWNrTXhYOW9BaFkxZTgwa01YXzhHQWJDUVEwMkxUUDlWQWxsWW9JOUtiSVpTWXd5LVp4UU9XZ3pkUncydWtMb1AxVWhydE9VOU4wc0E?oc=5",
-    "category": "Zendaya"
-  },
-  {
-    "title": "Zendaya revives one of Lady Gaga's most iconic Alexander McQueen looks - USA Today",
-    "artist": "Zendaya",
-    "source": "USA Today",
-    "time": "2026-12-10",
-    "image": "",
-    "spotify": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTEdtRzQ4b2JLaS04MlpRNm1aVEcwYUNJeDNHajlURk9HT2E4WXVHb3BzYTBYdGc3ZktlcFdHdTd4RWxUTW1WWmJGd2JkYUMxalQwNUVjb0xNekVVU2kwa2pja0VfOEl4el9GMTR0TDRrNUZvM2lkNFNCSWlrRUVUSjhhRk5qcTV5ajNhODVZMWtBNW8ydFpobTBoOWZEQzRmWVBQdlNIckhzWFlVamdOZ01rOXZLVXA1cUNNWV81NnpjZVpx?oc=5",
-    "category": "Zendaya"
-  },
-  {
-    "title": "Spider-Man: Brand New Day's Extended Cut Repeats the Same Mistake From 'Avengers Endgame: Encore' - The Direct",
-    "artist": "Spider-Man",
-    "source": "The Direct",
-    "time": "2026-12-10",
-    "image": "",
-    "spotify": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNzB2TXQyXzJETEN0UV9PZUFqWVlFWlFsckNOejgxNkQxV21udXJNLUhORGtoMXB1bnRyN3hrM0w3NUdUeWV5SHRIamwyQU5DUkhmSHdwaDMzMTBUX3Q0anF5NVJycC0xLWozOTdVeXBhMkFYZG44aWJxUnMtaEJib3ZRaE9IY2JnS254bXhwbEZKQlkxUFE?oc=5",
-    "category": "Movies"
-  },
-  {
-    "title": "Spider-Man: Brand New Day Nearly Saw Peter Parker Use This Iconic MCU Weapon To Stop The Hulk - ComicBookMovie.com",
-    "artist": "Spider-Man",
-    "source": "ComicBookMovie.com",
-    "time": "2026-12-10",
-    "image": "",
-    "spotify": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOSkpJcWNITlJhYkhhaF9qMzVSaDV1OE1VV09JaHlZUHhwal9zVzFFaFk1LXJzZ1BXX3hFQXlOdWdDWk9hLTlYVEVMbmpCVFVEalVwMkstOGtKTWdrVXAyRXdzLXhkcnRfR3ZiUklzMm5OaEdaODRpRlJ1Wm5kZjdMWUFyS3ZnUWc4bk01UGtCTFA0NDBBcjhyWGlCYWZ3eWdwVmNvVktlbzBfVlVoUGdwNnBxSVFLd184dFBBWWFtVjNIV3lWZ0JqeFZaSUdsaGl3OVpRanUzS0lMT3FRekNZbW4ybVMwMDJyMXpRRkcyTkZER19lVVE?oc=5",
+    "spotify": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNY3lHSURoX3otV05QVEpsMUhib2JMVmJfa1pwU1hhWm1jcy00d18tT2x5RHR3UGpZN2hVUlZVZlc5eFZVSkFONkk4RzJWMG94YjJ0Mmo3ZFBGQWJFajRJei1JOEdzcE55a3U4b0dFbmFaYjVTQm5rc242a2JtV1V4bG1iRHk2ZzRRbC1BOGxVWHYzUQ?oc=5",
     "category": "Movies"
   },
   {
@@ -99,21 +216,12 @@
     "category": "Zendaya"
   },
   {
-    "title": "\u2018Spider-Man: Brand New Day\u2019 Team Spent a Year Figuring Out How to Beat the Hulk - The Hollywood Reporter",
+    "title": "Elizabeth Holmes vs. Spider-Man: Why the biggest domestic hit ever is trailing a doc for the Globes\u2019 box-office award - Gold Derby",
     "artist": "Spider-Man",
-    "source": "The Hollywood Reporter",
+    "source": "Gold Derby",
     "time": "2026-12-09",
     "image": "",
-    "spotify": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPY09sT1Jnc09rREprcEVKVV9KMUFWMm91WEEwSFJkYzRpWlFwYXBuUHBuVExEU205ck52d2sxWkV2R2VEMU13cHYyYjhvRFlWMEs5QWpQNHRRTW40QVZoaWlHVEh4ZGNsZGx1V3VRSDBiQnhZNnNYdXgtM2h0VW5sb0dheDdBeVhPejV6UUx3MFA5Z0gyUW5BbVVVLWlWOGJpRVlHQWJDbkVJdGxkanhKVHVkSFY?oc=5",
-    "category": "Movies"
-  },
-  {
-    "title": "Two Marvel Stars Tease Wolverine and Spider-Man Will Appear in Avengers: Doomsday - Polygon.com",
-    "artist": "Spider-Man",
-    "source": "Polygon.com",
-    "time": "2026-12-09",
-    "image": "",
-    "spotify": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZjJZYXQ0SGUzcHcwdUZOVjZMck1BUHU3N0dnbjh6RTFjemlpTW83TzFLZ0lzUEN3Rk10TEwzNTEzRTdReDJvUGYzVUs4MmJ2bThWVC1rbkwtLXc0OU5CaDZCYjgyZkwyZFlqVWdyUG1JQ2hFT2dZbDYtU3oxeUZ0cTM2R0plUkhxc3hCSGJKYWlwN1IwUzVSeHhRdw?oc=5",
+    "spotify": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR09qcXNHZkl6OUlHR3JyV3k3ZzJ6UFFpbmZza3JmOVRCeWpGaXJ5VEx3Ti1WaG5RZnFYcnEyYkdvdWhYNjF0Y1lzTmhwajljTFI4R3R1RHk0WmgzbFAwX2hoQXVSOWFJYnBvdW83UHFLMW1scWQxOVFrN0JucFFFa1NHclFDZzVkVGdBQ0FuUUU3b0dGeUJXLWp0M255NXRwTDBvVkxZY2NvWkE?oc=5",
     "category": "Movies"
   },
   {
@@ -126,39 +234,30 @@
     "category": "Beyonce News"
   },
   {
+    "title": "How Beyonc\u00e9 became a staple of Barack Obama's music playlists - USA Today",
+    "artist": "Beyonce",
+    "source": "USA Today",
+    "time": "2026-12-09",
+    "image": "",
+    "spotify": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWDF0V2FaMjY0S3RhemRRNm1CRm9hbFRNdUdoVjR3VnByY25YMDhjSE1lVldwTTFtREM5cDFMS2dtY2pJTnJvRDBoWTUwRWdhNDVrNi16S3hpRWlKMHpVdGx1eGhXLTNPYWk4QnhWY0YxWVJ6OFIyVXdncEdZeHRRNkkyTm5NRXVVWDZfUDhVX0lCamRRQ2ZfVnZULW1qSHQtRmR3ZU9YYlhaTURqVDV2YXVmUjV2YVk?oc=5",
+    "category": "Beyonce News"
+  },
+  {
+    "title": "Beyonc\u00e9, Tinashe and Tems make Barack Obama\u2019s favorite songs of 2026 list - TheGrio",
+    "artist": "Beyonce",
+    "source": "TheGrio",
+    "time": "2026-12-09",
+    "image": "",
+    "spotify": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcW1xcWZoUmpTc1QxQXY5d1VHWXI1NVhCMGlWTHY1YUF2NEZmLVJQc183RkNJMC1QbDIxMHNXOW5LOHVCMVplZjIzWjBubzJZTkt0eTR2OGNUWGtkTHpBUmdvUEhUbzZMRlNqT1BTSzRWeTNJTTRaSUR2dHo3Rmk4NHJzRQ?oc=5",
+    "category": "Beyonce News"
+  },
+  {
     "title": "Obama Lists Beyonc\u00e9, Don Toliver, Tinashe, and Bruce Springsteen Among Top Songs of the Year - Rolling Stone",
     "artist": "Beyonce",
     "source": "Rolling Stone",
     "time": "2026-12-09",
     "image": "",
     "spotify": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaEFFSzB0ZXo5TFc4dTYyajBBVmRVZjlXaW5RMElVUFozTk12cmpqamh4QUlGWGhna1lUVDdSNThvRXlKcVRtV0oxYVNxU1dpZ3FaeHZUNjdaRWZYMUx6NHZoOVJRSnViakU0RUZLN2RubmVpWUNfNE1qVERHdkM5VE5Ycl85S0pvOWhORVdpdW5wRjAxWl94U2c0NUpQMTIyNUJ4ZDhQU3NvQ1JLRUlIWmVrTlZnUQ?oc=5",
-    "category": "Beyonce News"
-  },
-  {
-    "title": "Spider-Man: Brand New Day\u2019s New Post-Credits Scenes Make MCU History - ScreenRant",
-    "artist": "Spider-Man",
-    "source": "ScreenRant",
-    "time": "2026-12-08",
-    "image": "",
-    "spotify": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSGRyV0dPeTJhSHpaUzc4Z2hBVGpPSlg3cjhLZkswYTJuWlVXN3pWbDZvM1oxeWxNWllKSUs5TFlpUl9YUW52VlNtSU8zRzJaZkJIeHhmLURqTFpsb1dNeTBwSzRBZzNldXoxYjJZQ3lQbkd0eDlBX3hkZnNfaFpjYVRB?oc=5",
-    "category": "Movies"
-  },
-  {
-    "title": "Celebrity Designer for Bravo Stars, Taylor Swift, Beyonc\u00e9 Steps in After Viral Couple Loses Engagement Ring - Good News Network",
-    "artist": "Beyonce",
-    "source": "Good News Network",
-    "time": "2026-12-08",
-    "image": "",
-    "spotify": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOc0o0UG04Q3duWjlmek1NbzQ0VnRyaXVkalBvZkNoNGFlUlBpVFFkNmo3VnBDR0JrSWJpZjZ4dUF5ai1pc1RIeHZZQWxUSjY4ei1ta1p4ZXBXdTdvTG1LdFdCaFRoZ0pRRlRwTlh4WkQ4ck8zd1JjSXFxRHA5OU5OclRDODBVRUE?oc=5",
-    "category": "Beyonce News"
-  },
-  {
-    "title": "How Levi\u2019s CEO Seized the Moment Beyonc\u00e9 Released \u2018Levii\u2019s Jeans\u2019 - WSJ",
-    "artist": "Beyonce",
-    "source": "WSJ",
-    "time": "2026-12-08",
-    "image": "",
-    "spotify": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMFBycU0ySzhLX29IWDBkWXlfMklwNk1zUkNWMklQeWo1Uzd0TE5wZlhzV3JVamo0WU04dHQzQjJiRHIzOExPMDFLU2o2aHdodkZzZHJGNDdlN00tUF9nU0owcW5tVmhLaEt2czljSFRSR1RZcWljbERQV0xzVWoxcTllLWxPRk05emtJNTZHS3Z2aGlzM2ZsdlIydVpyRlRNdGdERDRHN05CRmhiRlZFVllFUHFxeEF6Q09Jb2paOWdxUQ?oc=5",
     "category": "Beyonce News"
   },
   {
@@ -177,15 +276,6 @@
     "time": "2026-12-04",
     "image": "https://i.scdn.co/image/ab67616d0000b2733a1282fb0b6d478734b69231",
     "spotify": "https://open.spotify.com/album/7yjR2B0JiR6Kh9mRJXe9Q7",
-    "category": "Music"
-  },
-  {
-    "title": "hate that i made you love me (live from the eternal sunshine tour)",
-    "artist": "Ariana Grande",
-    "source": "YouTube",
-    "time": "2026-12-04",
-    "image": "https://i.ytimg.com/vi/G8rVoC4Qg_k/hqdefault.jpg",
-    "spotify": "https://youtube.com/watch?v=G8rVoC4Qg_k",
     "category": "Music"
   },
   {
@@ -231,15 +321,6 @@
     "time": "2026-11-13",
     "image": "https://i.scdn.co/image/ab67616d0000b2731a5b6a147132898870bdc3a6",
     "spotify": "https://open.spotify.com/album/3AW3TheYh6k1F1YWRUnsBb",
-    "category": "Music"
-  },
-  {
-    "title": "Wash",
-    "artist": "Tori Kelly",
-    "source": "YouTube",
-    "time": "2026-11-12",
-    "image": "https://i.ytimg.com/vi/1e1lzvEZfWk/hqdefault.jpg",
-    "spotify": "https://youtube.com/watch?v=1e1lzvEZfWk",
     "category": "Music"
   }
 ]
