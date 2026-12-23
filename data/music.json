@@ -1,5 +1,23 @@
 [
   {
+    "title": "I appeal to you, brothers and sisters, in the name of our Lord Jesus Christ, that all of you agree with one another in what you say and that there be no divisions among you, but that you be perfectly united in mind and thought.",
+    "artist": "1 Corinthians 1:10",
+    "source": "OurManna",
+    "time": "2026-12-23",
+    "image": "",
+    "spotify": "http://www.ourmanna.com/",
+    "category": "Faith"
+  },
+  {
+    "title": "Currently featured on beyonce.com",
+    "artist": "Beyonce",
+    "source": "beyonce.com",
+    "time": "2026-12-23",
+    "image": "https://cdn.sanity.io/images/fvrrd1kn/production/b3b9cafcaa5992600b483529afb9a6b4c7124a7e-1200x630.png?w=1200",
+    "spotify": "https://beyonce.com",
+    "category": "Beyonce News"
+  },
+  {
     "title": "Tom Holland Recalls \"Horrendous\" 'Spider-Man: Brand New Day' Edit After First Audience Test Screening - Deadline",
     "artist": "Spider-Man",
     "source": "Deadline",
@@ -9,49 +27,58 @@
     "category": "Movies"
   },
   {
-    "title": "Jay-Z and Beyonc\u00e9\u2019s Daughter Rumi Carter Narrates Trailer for Super Bowl LXI Halftime Show - Yahoo",
-    "artist": "Beyonce",
-    "source": "Yahoo",
+    "title": "\u2018Avengers: Doomsday\u2019 Crosses $1B in 6 Days as Its Record Monday Box Office Tops \u2018Spider-Man: Brand New Day\u2019 - The Hollywood Reporter",
+    "artist": "Spider-Man",
+    "source": "The Hollywood Reporter",
     "time": "2026-12-22",
     "image": "",
-    "spotify": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUDUwZFRtWXVKZFVMWnhDRENRMkNPeFJ3M2tCb3ZleFQ3eDhMaG93Q21MNXlyeFFwU0xSTXd6Mkdua2RQWVZCVlNXZnczY2dOWU9MWE42Q1I3bHJsellOMGRLWFRYckRfcWNkZ29ZRTc1cEp5aFdzTFB1bmM1RUFWUVBYV1NwNUktM0tSd2xaS1h2cXBSWVhr?oc=5",
+    "spotify": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOME5XcFIxV1JCRXFmUDFyVTB1bC1Qcy1Kc2lmYUg5RlM0ZnJ6U2h3MjlFc1pKQ3B2VnVCQ1FOcGo0cGYzSkstMUttdlhmVU02cmx4dUl2WEgzTVRpUHVqMFQyanNUXzVDMGNnQ01nXzloclBOV1l5cTMzNUdleWVYRG9LVFZmR25Xd1B3TXNOU0xTWGlETVNJcUlua241Ykc3TDBCa05qYi1OSzk1dXl2YmpkQTlBRU5sX0g5UFhR?oc=5",
+    "category": "Movies"
+  },
+  {
+    "title": "\u2018Avengers: Doomsday\u2019 Earns $1 Billion in Six Days, Tying \u2018Spider-Man: Brand New Day\u2019 as Second-Fastest Movie to Hit the Milestone - Variety",
+    "artist": "Spider-Man",
+    "source": "Variety",
+    "time": "2026-12-22",
+    "image": "",
+    "spotify": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMUpma216cHdaWU5PR0UtTTZycDNQeVYzazhxS3hUQk9OeFFEY0RUZFFwakdzeDFCbFI1MUNsSXdrSzMwN3ZkaXRxSzFUS3laaFc2SHVGUm1yQ0YtN3FwNzBoODlzeVF0OUtDT25WRnF5N3lrai1EQXp0dW1LaXduMVJCQU5Va2ZYNEhJWG92azhqaDhrWFhqU0IzLThPRkt1SzZKNlA0NlpxcU1aRHZUT05XOEpWMGl1SEFScE05YlFuVExZV3c?oc=5",
+    "category": "Movies"
+  },
+  {
+    "title": "Jay-Z, Beyonc\u00e9\u2019s Daughter Rumi Carter, 9, Reigns as Narrator of Super Bowl Halftime Show Teaser - E! News",
+    "artist": "Beyonce",
+    "source": "E! News",
+    "time": "2026-12-22",
+    "image": "",
+    "spotify": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRkNLQjJmS0xvcXVDaXd0eFZDYWtzMHM0MzB2WVlnQUNZUHNsTGY0U01Gd29FQU9UbDlhdE1aME1CUEk0OGtOSFhraUdmNmxOSnN2dE5YcEg2RGRFbWYtUWE4Mm1ULXdueW5DYlBwZmdaNDZSNUk3VlBURXBZTkp6Y3JzOHpVZUNiQWZPaGZvemFvWDlzUkhHb2VnTjNxR0Q2MnlKMm04S2ZPZw?oc=5",
     "category": "Beyonce News"
   },
   {
-    "title": "Jay-Z features daughter Rumi Carter in new Super Bowl ad: Watch - USA Today",
+    "title": "Beyonc\u00e9 and Jay-Z\u2019s 9-year-old daughter Rumi narrates new Super Bowl halftime show trailer - Entertainment Weekly",
     "artist": "Beyonce",
-    "source": "USA Today",
+    "source": "Entertainment Weekly",
     "time": "2026-12-22",
     "image": "",
-    "spotify": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZDkwNXF0VEhhRTI3bU0wcEJSYms0RVJfYmM3MEk3aHlKT3ZZTGxlMWxwYmE5VU1PeUpSMG1JYUdhTzFWZ1Exb00zUU9Ld3Vvc241dktzdFBCQ0ZEU3ZORGNfWUNCNkw4ZnhKNnZibEJiR3VxYWF5R08tZDlHVnlFY3NaaU9UTDA2ZVNtMjYzM3lUZEI1eGh5VkdncHEwQ2dSOUVyS1hLdkdKT1pKU2p0RTBzVkE1ck9qSWk4TkR1ZDRVV0taSTZKcWphaGxuVWJUVDhVek1mZGtDb3M?oc=5",
+    "spotify": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZHFVM2hXenU5ckhGeU9iOXJNR05QMk8wTHlqY2pRZ3VzTUR5a2lScnZheDEwbzlZVDU0U0RvRFRLcG5VZW1oMG11aE9UXzJXMmpodFRPX3JqY1RMRElCRUI4T01GYWlaY1gzc3NCSkhOVFctSTQxa0g3b1ZnakU5czNmNlJzUEhRcEoyOEpSWWkzRzhjVjB1Ng?oc=5",
     "category": "Beyonce News"
   },
   {
-    "title": "Jay-Z and Beyonc\u00e9's Youngest Daughter Rumi Carter Narrates Super Bowl LXI Teaser - Complex",
+    "title": "Beyonc\u00e9 and Jay-Z's Daughter Rumi Just Landed a Major Super Bowl Gig - PureWow",
     "artist": "Beyonce",
-    "source": "Complex",
+    "source": "PureWow",
     "time": "2026-12-22",
     "image": "",
-    "spotify": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRjBSdHJ4OTJ3NUt4MHBIZEhSbDNTQlY1ZVNHMW9qLWtycHZRRmlMODZvUDliamdrTmRFTWdvbldseTJKMW0zdzkwcTVaQ0Jidkg1NDBSMFk4SU5qbzVXM2FJdnY2dGNCbl9qVFdPc0Q2TFA5dTluLVNiZFp2OG1RSHZQQ1UyNWFz?oc=5",
+    "spotify": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPemY3LXJHbHpidUNqcDF3NWpoNFI1Sy1VUkhjUG1TRWNncHNLVDEteHVWdVVaZFRmVGRnczFBSHNublJWSmlaX2RHczYyMVJHV2djQ3ZwTl9xNGtRTnh5R1NsRzdWa3Z6WEF1VzloYlYxTm1WbURVSFNYbzFEa0FGVk9OdHNZSFltcmR3?oc=5",
     "category": "Beyonce News"
   },
   {
-    "title": "Come to me, all you who are weary and burdened, and I will give you rest.",
-    "artist": "Matthew 11:28",
-    "source": "OurManna",
-    "time": "2026-12-22",
+    "title": "Meet Ernesto Casillas, The Makeup Artist Behind Zendaya\u2019s Dune Glam - Coveteur",
+    "artist": "Zendaya",
+    "source": "Coveteur",
+    "time": "2026-12-21",
     "image": "",
-    "spotify": "http://www.ourmanna.com/",
-    "category": "Faith"
-  },
-  {
-    "title": "Currently featured on beyonce.com",
-    "artist": "Beyonce",
-    "source": "beyonce.com",
-    "time": "2026-12-22",
-    "image": "https://cdn.sanity.io/images/fvrrd1kn/production/b3b9cafcaa5992600b483529afb9a6b4c7124a7e-1200x630.png?w=1200",
-    "spotify": "https://beyonce.com",
-    "category": "Beyonce News"
+    "spotify": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE55T0RkTXlENEQxUmdHem16YWJJdXN1VUNUSk56ZncxWV9Nd1UzZXVpYUNhYTNSN0doc1pKR1ZSZzZmMy1OeU01dlpLRXBxeUhTQU5oWjUyaVQ2eDQ?oc=5",
+    "category": "Zendaya"
   },
   {
     "title": "Tom Holland Bashes \u2018Spider-Man: Brand New Day\u2019 Test Screenings for Threatening to Make the Movie \u2018Horrendous\u2019 - Variety",
@@ -72,57 +99,48 @@
     "category": "Movies"
   },
   {
-    "title": "Tom Holland says test screenings nearly led to 'horrendous' Spider-Man: Brand New Day cut - Polygon.com",
+    "title": "'Avengers Doomsday' Finally Answers a 5-Year Spider-Man Mystery - MovieWeb",
     "artist": "Spider-Man",
-    "source": "Polygon.com",
+    "source": "MovieWeb",
     "time": "2026-12-21",
     "image": "",
-    "spotify": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQU1ZKQkhxLUJ4RHhGek8tRzJPWU5zVGNOLXFxUl9odlh2SnowUmExOTYzTEd2SkplTFpkdkNPY2w1dzdMTjJRbHlNWkZFTEJjUWFVMENjR3U5UTlZZzRVRmNYdm8xZFJLMUx3X2IyMUFNN0x4dTRpc2RyRTRWSVpuTFdKYw?oc=5",
+    "spotify": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5iUkdNQzQtanVSTmJyUUkwdDdlcEZrWnFnRGFNRzRoVVlfRS1vQzRBOWtRQUo4T2dxWmZLaUw4TExzR041X0NaMHFrNlNmbDlRdnZzTGVsRHNwdFFmc3BUYzJiMmhKaTAyd3U2Ylc0LVZaTFE?oc=5",
     "category": "Movies"
   },
   {
-    "title": "Spider-Man: Brand New Day\u2019s \u201cHorrendous\u201d Early Cuts Detailed By Tom Holland - ScreenRant",
-    "artist": "Spider-Man",
-    "source": "ScreenRant",
-    "time": "2026-12-21",
-    "image": "",
-    "spotify": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcFNBZ09hQlR6czNQSFdxNUpRUkdBMTBiZTAxcFJBaUVJcDZ1blJsWGNfc2ZfS0JzREUwdlZ3dFBESWlrZFViTTItQjhWQUIxNi0zdUhkakE4WHBoREZ5MmQ4RkFjc3Q0RU8xMXB5SzRuQll3NzZOaDdpZmVEeXA5YndUT0cyR2ZP?oc=5",
-    "category": "Movies"
-  },
-  {
-    "title": "Tom Holland Reveals \"Horrendous\" Cut of Spider-Man: Brand New Day Was Made After Test Screenings - ComicBook.com",
-    "artist": "Spider-Man",
-    "source": "ComicBook.com",
-    "time": "2026-12-21",
-    "image": "",
-    "spotify": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZjVMemdOcWcyMDNHWjZRUGp1WXRtZ0o3OUlaSGgzdFdFanJmODRidWRTTnUyVWNjbVk3cXYxR3BWZ0dTMVh1b0hWQkwyVThpVUNDU1ZBMHY0YV9iNDdDMEFMYzdaSzUzR2Z1anc2RGIwNFZQZmdjS2g5cE9mZW1YVkRMY05TNHhsbjdvVnZ6OEUtNGZRa0VLaTQtVHg?oc=5",
-    "category": "Movies"
-  },
-  {
-    "title": "Fans Were Mocked for Buying Beyonc\u00e9\u2019s $948 \u2018Empty\u2019 Box. eBay Says One Sold for $6,000 - Yahoo",
+    "title": "BeyHive Holiday Haul! Beyonc\u00e9 Drops Rare Autographed Vinyls For Bee Keeper Box Buyer While Super Bowl Chatter Gets Louder - Bossip",
     "artist": "Beyonce",
-    "source": "Yahoo",
-    "time": "2026-12-20",
+    "source": "Bossip",
+    "time": "2026-12-21",
     "image": "",
-    "spotify": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYnVsV1VIcEl4RUpXdlJXUG1xbHd0c3RUZE5YNHBmN1NNaTlrTlJDaUpmaGJpTEdvRUd3YU1lcUhoMlYtTmsydWJlMFhFQ1A1clVnb1ZuUTZoOG1iR0hGSDJwc0lXTXlmS1V0SVpmNWlwWjl2TXhEOE9SX3h2SkUzeU9wNEs1YVdjc3B0UHlSWWF1bm1TdGtCM0RUS001SUJhNEdldW9sendVWkk?oc=5",
+    "spotify": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbkp0RHhYMWN4cTBEdUtxOElQNHBKRkVnR3NJeWU1YW9iUGM2STRoZkFicTFqLWN1d1ZDZ1p6S2JURmotUTlXYW0yTmthZzY4di1UVkE2ZnJDbnBoMnhjTmtibnNMa0dFSEttZC1JWlo1Yl9lQ1JZVVFLMzJLd1pEdmlEY3VYOHE4cWFwYUZPQjE?oc=5",
     "category": "Beyonce News"
   },
   {
-    "title": "Beyonc\u00e9 surprises fans who bought her $948 collector\u2019s box with rare vinyl records - TheGrio",
-    "artist": "Beyonce",
-    "source": "TheGrio",
+    "title": "Zendaya\u2019s Most Otherworldly, Stunning Looks From \u2018Dune: Part Three\u2019 Press Tour - TODAY.com",
+    "artist": "Zendaya",
+    "source": "TODAY.com",
     "time": "2026-12-19",
     "image": "",
-    "spotify": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5wVlp2RXNLNUFxNkplSnAwRHlOdUl5Wk1HdEo2d1MzaExYYTU5R3VzX1BqMlJKSzVpX0ZRa1hMVmZMejhtSXVVNnFORWhNV2hTX0hYc2VVVmVMOUxSd0hEQ3dTbTZsVHliUW1PNUJEZURkZmVTUUJGVnVkb3M1QQ?oc=5",
+    "spotify": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMU1FZk50QWdJckN4T3lybGstN29XRUcxMmxMNjZZSS1MTHVmcVBGdmJ4T0daWjlSVWpNckpRaGs5WGM1bHp0d3c5UDFNVWoxcF9TYzQ2c1BrWG1VWFJRODJ4dm15ckxkbmFQc3h5dzRnaWpNcUVUWlpGT3VEb2pDdFBETDNtc2xFQXpqVExOdlA0ZFVfWHZtb2hDbzk?oc=5",
+    "category": "Zendaya"
+  },
+  {
+    "title": "Ring the Alarm! Beyonc\u00e9 Surprises Fans With Rare Vinyls Inside Those $948 Collector\u2019s Boxes - Billboard",
+    "artist": "Beyonce",
+    "source": "Billboard",
+    "time": "2026-12-19",
+    "image": "",
+    "spotify": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMDZFSEVHYkhTb0ZMT21fNHhveGJFSWxYczZmMUItMXNBNU9jdUlWdDFzbU4wekwybDB4Q19kTkVxUGltVTh5bEtERGdKV0pGQmJ6SW1OWjdhN0NSSHBGZDE5NTRqMW9GSnZwUlRYTlZjYi16YTBNY2prcDBPRVdNMVZrb19kVEZQMVBYYnVBalk3Tm5pSUt2c3ZXeHg4WFp0?oc=5",
     "category": "Beyonce News"
   },
   {
-    "title": "Beyonc\u00e9\u2019s $1,000 Collector\u2019s Box Wasn\u2019t Empty After All - Stereogum",
+    "title": "Beyonc\u00e9\u2019s $1,000 Collector\u2019s Box Revealed to Contain Her Entire Discography on Vinyl - Complex",
     "artist": "Beyonce",
-    "source": "Stereogum",
-    "time": "2026-12-19",
+    "source": "Complex",
+    "time": "2026-12-18",
     "image": "",
-    "spotify": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOVdDWDMxdHZHdkdvdEFRRmlVRWxTdlFGalBUdlZWV1FJTWV0OHpueFlBZHRTdU9lbk1ScHpSdWI0RUJCejlPdmRnYUZmckRjeUE5RDhaVzl1TDN2TmFQMVYwSmg3bzROQnBzRTdYT3dkMlVDaE5wZkZZSHRGRjBzTloyMXZaWXJHVHhnYkxR?oc=5",
+    "spotify": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1fakFJd3BWWXB6eW8xN0V4ajZqYWlrb3lWYVlwaS12S2QtMU4zYXBHTkFGSWlkZUlWc0ZJMEdia1JqXzZfbzB1U1VOUTAxMHFKbDBOUHpKX0N6NGhyOWxfaVJJUUFuLWY0czNWU3ZVVWF0cnJQSkE?oc=5",
     "category": "Beyonce News"
   },
   {
@@ -133,6 +151,15 @@
     "image": "https://i.scdn.co/image/ab67616d0000b2731c6a79bcd5b3b4550726462d",
     "spotify": "https://open.spotify.com/album/5UDCUG3ADIithNd84M96sn",
     "category": "Music"
+  },
+  {
+    "title": "Breaking Down Zendaya's Extraterrestrial 'Dune: Part Three' Press Tour Style - WWD",
+    "artist": "Zendaya",
+    "source": "WWD",
+    "time": "2026-12-17",
+    "image": "",
+    "spotify": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZEFBTl8xUk1aQ01oTVB3ZVo5bThXdlRYbzFkQzhZNlM3VjN1dkN2aElWM01tSmVwZG5NckRaUE5LcjExMGNxcDBDNTQyN24yTDcyQmJDYXdVNU9jRDF3bU1NTnJkTlROcHphZWZFbVN1WHBUVkpZMkh1bDA1OGZkYTYxLXZvOHhIMFdlQk9fSElBZUVaUW04Z0lZYw?oc=5",
+    "category": "Zendaya"
   },
   {
     "title": "Yucca Valley",
@@ -225,6 +252,15 @@
     "category": "Music"
   },
   {
+    "title": "Method dressing: Zendaya shows she is fashion\u2019s MVP in coveted McQueen look at Dune premiere - The Guardian",
+    "artist": "Zendaya",
+    "source": "The Guardian",
+    "time": "2026-12-11",
+    "image": "",
+    "spotify": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeklTTFJvMUU1TnZVSnZDUnhXMnJ1RndqX3FLSllGQmhRZk1TZW1WZWlwSkx3SnBHTlgtRUxiMDZadkhnZ0MyWmhrZTdhSGptb1RiMU5OQ29haVpsOTZGSHM0bF9CUnFpSHlyM3BrZkh0WnhaZ1ZhNkYyV1c3TFNvNVRjRXVXRWFfbkhxZlZPTnFCMUZhdXdrWGlqa1lsOUNUZ05LN2pwVWxwXzNvaEpJb1RxUmNnM0M3dmdjVDNKOHRlNlBOc0h6UExZeU9obmRP?oc=5",
+    "category": "Zendaya"
+  },
+  {
     "title": "hate that i made you love me (live from the eternal sunshine tour)",
     "artist": "Ariana Grande",
     "source": "Spotify",
@@ -243,6 +279,15 @@
     "category": "Music"
   },
   {
+    "title": "A Visual History of Zendaya\u2019s Method Dressing - Vogue",
+    "artist": "Zendaya",
+    "source": "Vogue",
+    "time": "2026-12-03",
+    "image": "",
+    "spotify": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ISl9LSWlBRXVqMFhXMFhId05EMFdDSVR2V2NSbVBqam84QzFNZTcxMU5DajRON2ExeHJxOGRuNEhSazFTVnNsYW1zSlJEQk51b2swc0trMm9kZGtDeDk2YTVVODdMdUI5SU55Y1pB?oc=5",
+    "category": "Zendaya"
+  },
+  {
     "title": "Prime Volleyball League 2026: Full PVL schedule and where to watch live streaming and telecast in India - Olympics",
     "artist": "Volleyball",
     "source": "Olympics",
@@ -258,15 +303,6 @@
     "time": "2026-11-24",
     "image": "https://i.scdn.co/image/ab67616d0000b2735f075e5cb946a092ab3b6cfa",
     "spotify": "https://open.spotify.com/album/1RPVRmHRcbsDdPzmU4BMOr",
-    "category": "Music"
-  },
-  {
-    "title": "Rye",
-    "artist": "Sondae",
-    "source": "YouTube",
-    "time": "2026-11-23",
-    "image": "https://i.ytimg.com/vi/CHgMDcqls9U/hqdefault.jpg",
-    "spotify": "https://youtube.com/watch?v=CHgMDcqls9U",
     "category": "Music"
   }
 ]
